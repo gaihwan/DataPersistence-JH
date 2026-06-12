@@ -1,0 +1,31 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.37328.6 d17.14
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{8BC9CEB8-8B4A-11D0-8D11-00A0C91BC942}") = "DataPersistence-JH", "DataPersistence-JH\DataPersistence-JH.vcxproj", "{C6CAD694-D808-4E45-B07F-1AB608862D14}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|x64 = Debug|x64
+		Debug|x86 = Debug|x86
+		Release|x64 = Release|x64
+		Release|x86 = Release|x86
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{C6CAD694-D808-4E45-B07F-1AB608862D14}.Debug|x64.ActiveCfg = Debug|x64
+		{C6CAD694-D808-4E45-B07F-1AB608862D14}.Debug|x64.Build.0 = Debug|x64
+		{C6CAD694-D808-4E45-B07F-1AB608862D14}.Debug|x86.ActiveCfg = Debug|Win32
+		{C6CAD694-D808-4E45-B07F-1AB608862D14}.Debug|x86.Build.0 = Debug|Win32
+		{C6CAD694-D808-4E45-B07F-1AB608862D14}.Release|x64.ActiveCfg = Release|x64
+		{C6CAD694-D808-4E45-B07F-1AB608862D14}.Release|x64.Build.0 = Release|x64
+		{C6CAD694-D808-4E45-B07F-1AB608862D14}.Release|x86.ActiveCfg = Release|Win32
+		{C6CAD694-D808-4E45-B07F-1AB608862D14}.Release|x86.Build.0 = Release|Win32
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {D1BA6443-38C1-41D7-B315-36E15C2306BA}
+	EndGlobalSection
+EndGlobal
